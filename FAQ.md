@@ -1,4 +1,4 @@
-Frequently Asked Questions about Miscreant:
+Below are frequently asked questions about Miscreant.
 
 ### 1. Q: If AES-SIV is so great, why have I never heard of it?
 
