@@ -2,13 +2,7 @@ Welcome to the Wiki for Miscreant: a misuse-resistant symmetric encryption libra
 
 * [[FAQ]]: frequently asked questions about Miscreant 
 * [[Nonce-Reuse Misuse Resistance]]: a quick tutorial on Miscreant's defining feature
-
-## Algorithms in Miscreant
-
-* [[AES-SIV]]: a misuse-resistant authenticated encryption mode of AES, defined in [RFC 5297]
-* [[AES-PMAC-SIV]]: a high-performance IoT-friendly parallelizable variant of AES-SIV, available only in Miscreant
-
-[RFC 5297]: https://tools.ietf.org/html/rfc5297
+* [[Encryption Algorithms]]: an overview of the AES-based ciphers and other constructions provided by Miscreant
 
 ## Language-Specific Documentation
 
