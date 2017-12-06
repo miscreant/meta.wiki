@@ -1,5 +1,12 @@
 ## AES-SIV
 
+**AES-SIV** is an authenticated mode of AES which provides [[nonce reuse misuse resistance]]. Described in [RFC 5297], it combines the [AES-CTR] ([NIST SP 800-38A]) mode of encryption with the [AES-CMAC]([NIST SP 800-38B]) function for integrity.
+
+[AES-CTR]: https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Counter_.28CTR.29
+[AES-CMAC]: https://en.wikipedia.org/wiki/One-key_MAC
+[NIST SP 800-38A]: https://dx.doi.org/10.6028/NIST.SP.800-38A
+[NIST SP 800-38B]: https://dx.doi.org/10.6028/NIST.SP.800-38B
+
 This section provides a more in-depth exploration of how the **AES-SIV** function operates.
 
 ### Encryption
@@ -43,9 +50,13 @@ then authenticated by **AES-CMAC**. If the computed `IV’` does not match the o
 
 ## AES-PMAC-SIV
 
-**AES-PMAC-SIV** is a parallelizable variant of **AES-SIV**.
+**AES-PMAC-SIV** is a fully parallelizable variant of **AES-SIV** which substitutes the [AES-PMAC] function for integrity, providing effectively identical security properties as the original construction, but much better performance on systems which provide parallel hardware implementations of AES, namely Intel/AMD CPUs.
 
-More info coming soon!
+Though it has not yet been described by a standards body and it is only presently available in Miscreant libraries, **AES-PMAC-SIV** is a compelling algorithm which retains all of the original security properties of **AES-SIV** according to [Phil Rogaway], the cryptographer who originally designed the **AES-SIV**, **AES-CMAC**, and **AES-PMAC** algorithms:
+
+> The proof in the SIV paper uses generic properties of the SIV construction: you can stick in any provably-sound PRF. Quantitative results will depend on the quality of the PRF, but in the case of CMAC and PMAC, the ‘basic’ bounds are the same (within a small constant). I remember there being somewhat improved bounds for PMAC, like [Nandi, Mandal 2007], but by the time you throw in CTR, it probably doesn’t help. So, yes, effectively equivalent, as far as I know.
+
+[AES-PMAC]: http://web.cs.ucdavis.edu/~rogaway/ocb/pmac-bak.htm
 
 ## STREAM
 
