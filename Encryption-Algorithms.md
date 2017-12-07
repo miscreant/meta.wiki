@@ -1,6 +1,6 @@
 ## AES-SIV
 
-**AES-SIV** is an authenticated mode of AES which provides [[nonce reuse misuse resistance]]. Described in [RFC 5297], it combines the [AES-CTR] ([NIST SP 800-38A]) mode of encryption with the [AES-CMAC]([NIST SP 800-38B]) function for integrity. It was originally defined in the paper [Deterministic Authenticated-Encryption: A Provable-Security Treatment of the Key-Wrap Problem].
+**AES-SIV** is an authenticated mode of AES which provides [[nonce reuse misuse resistance]]. Described in [RFC 5297], it combines the [AES-CTR] ([NIST SP 800-38A]) mode of encryption with the [AES-CMAC] ([NIST SP 800-38B]) function for integrity. It was originally defined in the paper [Deterministic Authenticated-Encryption: A Provable-Security Treatment of the Key-Wrap Problem].
 
 [RFC 5297]: https://tools.ietf.org/html/rfc5297
 [AES-CTR]: https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Counter_.28CTR.29
