@@ -1,11 +1,13 @@
 ## AES-SIV
 
-**AES-SIV** is an authenticated mode of AES which provides [[nonce reuse misuse resistance]]. Described in [RFC 5297], it combines the [AES-CTR] ([NIST SP 800-38A]) mode of encryption with the [AES-CMAC]([NIST SP 800-38B]) function for integrity.
+**AES-SIV** is an authenticated mode of AES which provides [[nonce reuse misuse resistance]]. Described in [RFC 5297], it combines the [AES-CTR] ([NIST SP 800-38A]) mode of encryption with the [AES-CMAC]([NIST SP 800-38B]) function for integrity. It was originally defined in the paper [Deterministic Authenticated-Encryption: A Provable-Security Treatment of the Key-Wrap Problem].
 
+[RFC 5297]: https://tools.ietf.org/html/rfc5297
 [AES-CTR]: https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Counter_.28CTR.29
 [AES-CMAC]: https://en.wikipedia.org/wiki/One-key_MAC
 [NIST SP 800-38A]: https://dx.doi.org/10.6028/NIST.SP.800-38A
 [NIST SP 800-38B]: https://dx.doi.org/10.6028/NIST.SP.800-38B
+[Deterministic Authenticated-Encryption: A Provable-Security Treatment of the Key-Wrap Problem]: http://web.cs.ucdavis.edu/~rogaway/papers/keywrap.pdf
 
 This section provides a more in-depth exploration of how the **AES-SIV** function operates.
 
@@ -57,6 +59,7 @@ Though it has not yet been described by a standards body and it is only presentl
 > The proof in the SIV paper uses generic properties of the SIV construction: you can stick in any provably-sound PRF. Quantitative results will depend on the quality of the PRF, but in the case of CMAC and PMAC, the ‘basic’ bounds are the same (within a small constant). I remember there being somewhat improved bounds for PMAC, like [Nandi, Mandal 2007], but by the time you throw in CTR, it probably doesn’t help. So, yes, effectively equivalent, as far as I know.
 
 [AES-PMAC]: http://web.cs.ucdavis.edu/~rogaway/ocb/pmac-bak.htm
+[Phil Rogaway]: https://en.wikipedia.org/wiki/Phillip_Rogaway
 
 ## STREAM
 
