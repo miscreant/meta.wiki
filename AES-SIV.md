@@ -45,5 +45,5 @@ This section provides a more in-depth exploration of how the **AES-SIV** functio
 
 ### Description:
 
-To decrypt a message, **AES-SIV** first performs an **AES-CTR** decryption of the message under the provided synthetic IV. The message headers *H<sub>1</sub>* through *H<sub>m</sub>* and candidate decryption message are
+To decrypt a message, **AES-SIV** first performs an **AES-CTR** decryption of the message under the provided synthetic IV. The message headers *H<sub>1</sub>* through *H<sub>m</sub>* and candidate decrypted message are
 then authenticated by **AES-CMAC**. If the computed `IV’` does not match the original one supplied, the decryption operation is aborted. Otherwise, we've authenticated the original plaintext and can return it.
