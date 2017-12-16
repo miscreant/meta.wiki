@@ -1,0 +1,5 @@
+**STREAM** is a a construction which, when combined with **AES-SIV** or **AES-PMAC-SIV**, provides online/streaming [authenticated encryption] and defends against reordering and truncation attacks. **STREAM** is formally proven to have the properties of a nonce-based online authenticated encryption (nOAE) construction and is described in the paper [Online Authenticated-Encryption and its Nonce-Reuse Misuse-Resistance] (Section 7, p. 18):
+
+![STREAM Diagram](https://miscreant.io/images/stream.svg)
+
+[Online Authenticated-Encryption and its Nonce-Reuse Misuse-Resistance]: https://eprint.iacr.org/2015/189.pdf
