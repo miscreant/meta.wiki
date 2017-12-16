@@ -1,6 +1,6 @@
 **AES-PMAC-SIV** is a fully parallelizable variant of **AES-SIV** which substitutes the [AES-PMAC] function for integrity:
 
-<img alt="STREAM Diagram" src="https://miscreant.io/images/pmac.svg" width="600px">
+<img alt="STREAM Diagram" src="https://miscreant.io/images/pmac.svg" width="500px">
 
 **AES-PMAC-SIV** provides effectively identical security properties as the original **AES-SIV** construction, but much better performance on systems which provide parallel hardware implementations of AES, namely Intel/AMD CPUs.
 
