@@ -14,7 +14,7 @@ The algorithm was designed by cryptographer [Phil Rogaway] and is described in t
 
 The STREAM design used in Miscreant has the following properties:
 
-- KDF is not mandatory: raw E<sub>k</sub> is used for encryption
+- KDF is not mandatory: raw E<sub>k</sub> is used for encryption. Using a KDF to derive a unique key per STREAM is still strongly encouraged
 - Nonce encoding is `nonce_prefix || ctr || last_block` where:
   - **nonce_prefix**: 8-byte (64-bit) fixed prefix
   - **ctr**: 32-bit big endian counter value
