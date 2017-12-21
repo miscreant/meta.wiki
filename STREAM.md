@@ -9,3 +9,14 @@ The algorithm was designed by cryptographer [Phil Rogaway] and is described in t
 ## Diagram
 
 ![STREAM Diagram](https://miscreant.io/images/stream.svg)
+
+## Design
+
+The STREAM design used in Miscreant has the following properties:
+
+- KDF is not mandatory: raw E<sub>k</sub> is used for encryption
+- Nonce encoding is `nonce_prefix || ctr || last_block` where:
+  - **nonce_prefix**: 8-byte (64-bit) fixed prefix
+  - **ctr**: 32-bit big endian counter value
+  - **last_block**: 1-byte flag indicating if this is the last block (`0x00` if false, `0x01` if true)
+- Associated data is per-message (as suggested in the IACR version of the paper)
