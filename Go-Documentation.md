@@ -21,7 +21,7 @@ You can generate a random key using the `miscreant.generateKey()` method, and th
 k := miscreant.GenerateKey(32)
 
 // Create a new cipher.AEAD instance
-c := miscreant.newAEAD("AES-PMAC-SIV", k, 16)
+c := miscreant.NewAEAD("AES-PMAC-SIV", k, 16)
 ```
 
 [cipher.AEAD]: https://golang.org/pkg/crypto/cipher/#AEAD
