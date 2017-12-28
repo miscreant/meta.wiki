@@ -13,11 +13,24 @@ Algorithms provided by Miscreant:
 
 ## Language-Specific Documentation
 
-* Go
-  * [[Go Quickstart]]
-  * [godoc](https://godoc.org/github.com/miscreant/miscreant/go)
+### Golang
+
+* [[Go Quickstart]]
+* [godoc](https://godoc.org/github.com/miscreant/miscreant/go)
+
+### JavaScript
+
 * [JavaScript documentation](https://github.com/miscreant/miscreant/tree/master/js#api)
+
+### Python
+
 * [Python documentation](https://github.com/miscreant/miscreant/tree/master/python#api)
+
+### Ruby
+
 * [Ruby documentation](http://www.rubydoc.info/gems/miscreant)
+
+### Rust
+
 * [Rust documentation](https://docs.rs/miscreant/)
 
