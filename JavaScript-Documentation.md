@@ -485,7 +485,7 @@ If you have already read the [Polyfill Security Warning](#polyfill-security-warn
 ```typescript
 const key = miscreant.AEAD.importKey(keyData, "AES-PMAC-SIV", new miscreant.PolyfillCryptoProvider());
 
-### Polyfill Security Warning
+## Polyfill Security Warning
 
 The AES polyfill implementation (off by default, see above) uses table lookups and is therefore not constant time. This means there's potential that cotenant or even remote attackers may be able to measure minute timing variations and use them to recover AES keys.
 
