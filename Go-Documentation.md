@@ -1,5 +1,3 @@
-Below is a quick guide to getting started with Miscreant in Go.
-
 ## Symmetric Encryption (AEAD)
 
 **Miscreant** implements the [cipher.AEAD] interface which provides [Authenticated Encryption with Associated Data]. This is the main API you should use for most purposes unless you have highly specific needs that are
