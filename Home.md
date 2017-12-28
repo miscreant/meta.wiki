@@ -35,3 +35,6 @@ Algorithms provided by Miscreant:
 
 * [Rust documentation](https://docs.rs/miscreant/)
 
+## Related Projects
+
+* [XSTREAM](https://github.com/miscreant/xstream/): public-key encryption based on Miscreant's [[STREAM]] implementation
