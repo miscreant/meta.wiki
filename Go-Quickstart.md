@@ -1,4 +1,4 @@
-Below is a quick guide to getting started with Miscreant
+Below is a quick guide to getting started with Miscreant in Go.
 
 ## Symmetric Encryption (AEAD)
 
