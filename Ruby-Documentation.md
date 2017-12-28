@@ -1,4 +1,4 @@
-## Symmetric Encryption (`Miscreant::AEAD`)
+## Symmetric Encryption (AEAD)
 
 The `Miscreant::AEAD` class provides the main interface to the **AES-SIV** misuse resistant authenticated encryption function.
 
