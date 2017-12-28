@@ -1,3 +1,19 @@
+## Installation
+
+Add this line to your application's Gemfile:
+
+```ruby
+gem "miscreant"
+```
+
+And then execute:
+
+    $ bundle
+
+Or install it yourself as:
+
+    $ gem install miscreant
+
 ## Symmetric Encryption (AEAD)
 
 The `Miscreant::AEAD` class provides the main interface to the **AES-SIV** misuse resistant authenticated encryption function.
