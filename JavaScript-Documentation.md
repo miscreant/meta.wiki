@@ -138,11 +138,9 @@ var decrypted = await key.open(ciphertext, nonce);
 
 ## STREAM API
 
-Miscreant implements an interface that permits incremental processing of encrypted data based on the [STREAM] construction, which is provably secure against a wide range of attacks including truncation and reordering attacks.
+Miscreant implements an interface that permits incremental processing of encrypted data based on the [[STREAM]] construction, which is provably secure against a wide range of attacks including truncation and reordering attacks.
 
 The API is provided in the form of `miscreant.StreamEncryptor` and `miscreant.StreamDecryptor` classes, which each take a per-***STREAM*** key and nonce, and from there operate a message-at-a-time on input plaintext/ciphertext along with optional per-message associated data (i.e. data you'd like to authenticate along with the encrypted message).
-
-[[STREAM]]
 
 ### miscreant.StreamEncryptor.importKey()
 
