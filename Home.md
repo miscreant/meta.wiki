@@ -24,7 +24,7 @@ Algorithms provided by Miscreant:
 
 ### Python
 
-* [Python documentation](https://github.com/miscreant/miscreant/tree/master/python#api)
+* [[Python Documentation]]
 
 ### Ruby
 
