@@ -484,6 +484,7 @@ If you have already read the [Polyfill Security Warning](#polyfill-security-warn
 
 ```typescript
 const key = miscreant.AEAD.importKey(keyData, "AES-PMAC-SIV", new miscreant.PolyfillCryptoProvider());
+```
 
 ## Polyfill Security Warning
 
