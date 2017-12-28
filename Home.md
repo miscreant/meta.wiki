@@ -20,7 +20,7 @@ Algorithms provided by Miscreant:
 
 ### JavaScript
 
-* [JavaScript documentation](https://github.com/miscreant/miscreant/tree/master/js#api)
+* [[JavaScript Documentation]]
 
 ### Python
 
