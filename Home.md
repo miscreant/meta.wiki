@@ -15,7 +15,7 @@ Algorithms provided by Miscreant:
 
 ### Golang
 
-* [[Go Quickstart]]
+* [[Go Documentation]]
 * [godoc](https://godoc.org/github.com/miscreant/miscreant/go)
 
 ### JavaScript
@@ -28,7 +28,8 @@ Algorithms provided by Miscreant:
 
 ### Ruby
 
-* [Ruby documentation](http://www.rubydoc.info/gems/miscreant)
+* [[Ruby Documentation]]
+* [Yardoc](http://www.rubydoc.info/gems/miscreant/0.3.0)
 
 ### Rust
 
