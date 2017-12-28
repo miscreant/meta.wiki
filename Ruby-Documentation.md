@@ -15,7 +15,7 @@ The `Miscreant::AEAD#seal` method encrypts a binary-encoded message along with a
 
 It's recommended to include a unique "nonce" value with each message. This prevents those who may be observing your ciphertexts from being able to tell if you encrypted the same message twice. However, unlike other cryptographic algorithms where using a nonce has catastrophic security implications such as key recovery, reusing a nonce with AES-SIV only leaks repeated ciphertexts to attackers.
 
-Example:
+**Example:**
 
 ```ruby
 message = "Hello, world!"
@@ -27,7 +27,7 @@ ciphertext = key.seal(message, nonce)
 
 The `Miscreant::AEAD#open` method decrypts a binary-encoded ciphertext with the given key.
 
-Example:
+**Example:**
 
 ```ruby
 message = "Hello, world!"
