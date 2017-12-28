@@ -107,3 +107,7 @@ if err != nil {
     panic(err)
 }
 ```
+
+## STREAM documentation
+
+Coming soon!
