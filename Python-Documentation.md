@@ -1,4 +1,4 @@
-## API
+## SIV API
 
 Import the `SIV` class from `miscreant.aes.siv` using:
 
