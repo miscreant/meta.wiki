@@ -83,3 +83,17 @@ int crypto_aead_aes128siv_encrypt(
 The **crypto_aead_aes128siv_encrypt()** method returns `0` on success and `-1` on error. Error conditions include:
 
 * Insufficient space in the `ct` buffer for the resulting ciphertext
+
+### crypto_aead_aes128siv_decrypt(): TODO
+
+### crypto_aead_aes256siv_encrypt(): TODO
+
+### crypto_aead_aes256siv_decrypt(): TODO
+
+### crypto_aead_aes128pmacsiv_encrypt(): TODO
+
+### crypto_aead_aes128pmacsiv_decrypt(): TODO
+
+### crypto_aead_aes256pmacsiv_encrypt(): TODO
+
+### crypto_aead_aes256pmacsiv_decrypt(): TODO
