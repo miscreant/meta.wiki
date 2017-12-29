@@ -13,6 +13,14 @@ Algorithms provided by Miscreant:
 
 ## Language-Specific Documentation
 
+### C/C++
+
+* [[C Documentation]]
+
+### C#/.NET
+
+* [[C# Documentation]]
+
 ### Golang
 
 * [[Go Documentation]]
