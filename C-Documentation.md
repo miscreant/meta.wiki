@@ -14,7 +14,9 @@ $ curl https://sh.rustup.rs -sSf | sh -s -- --default-toolchain nightly
 
 For more information on installing Rust, please see https://rustup.rs/
 
-## Building a Miscreant static library
+## Building `libmiscreant.a`
+
+Miscreant's Rust implementation can be built as a standard C static library.
 
 After installing Rust, clone the Miscreant repo:
 
