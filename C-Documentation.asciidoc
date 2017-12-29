@@ -13,3 +13,23 @@ $ curl https://sh.rustup.rs -sSf | sh -s -- --default-toolchain nightly
 ```
 
 For more information on installing Rust, please see https://rustup.rs/
+
+## Building a Miscreant static library
+
+After installing Rust, clone the Miscreant repo:
+
+```
+$ git clone git@github.com:miscreant/miscreant.git
+```
+
+Inside of the `rust/` subdirectory of this repo, run the following command to build `libmiscreant.a`:
+
+```
+cargo build --no-default-features --features=staticlib --release
+```
+
+This will create `target/release/libmiscreant.a` which exposes a C ABI and has no runtime dependencies. Link it as you normally would any static library, e.g.
+
+```
+cc -o myprog myprog.c libmiscreant.a
+```
