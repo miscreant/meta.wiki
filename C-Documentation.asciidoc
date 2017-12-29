@@ -1,6 +1,4 @@
-No implementation of Miscreant in C is presently available, however the [Rust] implementation of Miscreant exposes a C ABI which can be used in conjunction with C/C++ projects.
-
-[Rust]: https://github.com/miscreant/miscreant/tree/master/rust
+No implementation of Miscreant in C is presently available, however the [Rust](https://github.com/miscreant/miscreant/tree/master/rust) implementation of Miscreant exposes a C ABI which can be used in conjunction with C/C++ projects.
 
 This guide will take you through installing Rust, building the Rust implementation of Miscreant as a static library, and provide an overview of the C API/ABI.
 
