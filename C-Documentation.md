@@ -56,7 +56,7 @@ The **crypto_aead_aes128siv_encrypt()** function encrypts the given data with th
 
 #### Prototype
 
-```
+```c
 int crypto_aead_aes128siv_encrypt(
     uint8_t *ct, uint64_t *ctlen_p,
     const uint8_t *msg, uint64_t msglen,
