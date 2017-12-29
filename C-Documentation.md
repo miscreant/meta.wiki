@@ -1,4 +1,4 @@
-No implementation of Miscreant in C is presently available, however the Rust implementation of Miscreant exposes a C ABI which can be used in conjunction with C/C++ projects:
+No implementation of Miscreant in C is presently available, however the Rust implementation of Miscreant exposes a C API/ABI which can be used in conjunction with C/C++ projects:
 
 https://github.com/miscreant/miscreant/tree/master/rust
 
@@ -28,10 +28,17 @@ Inside of the `rust/` subdirectory of this repo, run the following command to bu
 cargo build --no-default-features --features=staticlib --release
 ```
 
-This will create `target/release/libmiscreant.a` which exposes a C ABI and has no runtime dependencies. Link it as you normally would any static library, e.g.
+This will create `target/release/libmiscreant.a` which exposes a C ABI and has no runtime dependencies.
+
+## Using `libmiscreant.a` in a C/C++ project.
+
+The [miscreant.h](https://github.com/miscreant/miscreant/blob/master/rust/include/miscreant.h) C header file describes `libmiscreant.a`'s API.
+
+Link `libmiscreant.a` as you normally would any static library, e.g.
 
 ```
 cc -o myprog myprog.c libmiscreant.a
 ```
 
 The Miscreant Rust FFI tests include an [example Makefile for a Miscreant C project](https://github.com/miscreant/miscreant/blob/master/rust/tests/ffi/Makefile).
+
