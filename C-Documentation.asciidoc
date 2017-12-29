@@ -33,3 +33,5 @@ This will create `target/release/libmiscreant.a` which exposes a C ABI and has n
 ```
 cc -o myprog myprog.c libmiscreant.a
 ```
+
+The Miscreant Rust FFI tests include an [example Makefile for a Miscreant C project](https://github.com/miscreant/miscreant/blob/master/rust/tests/ffi/Makefile).
