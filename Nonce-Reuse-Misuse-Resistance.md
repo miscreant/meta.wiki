@@ -12,4 +12,4 @@ Non-SIV-mode ciphers based on AES-CTR (including AES-GCM) leak the XORs of plain
 
 Another example of a "CTR Penguin":
 
-[!CTR Penguin 2](https://i.imgur.com/d9nZTf4.png)
+![CTR Penguin 2](https://i.imgur.com/d9nZTf4.png)
