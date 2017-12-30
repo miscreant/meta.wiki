@@ -6,10 +6,10 @@ Ciphers with nonce reuse misuse resistance do not fail catastrophically in this 
 
 ## Visual Example
 
-Non-SIV-mode ciphers based on AES-CTR (including AES-GCM) leak the XORs of plaintexts when nonce reuse occurs:
+Non-SIV-mode ciphers based on AES-CTR (including AES-GCM) leak the XORs of plaintexts when nonce reuse occurs (taken from this [@angealbertini tweet](https://twitter.com/angealbertini/status/425561082841690112)):
 
 ![CTR Penguin](https://i.imgur.com/M4zHu5l.png)
 
-Another example of a "CTR Penguin":
+Another example of a "CTR Penguin" (from this [@Sc00bzT tweet](https://twitter.com/Sc00bzT/status/425852188703744000)):
 
 ![CTR Penguin 2](https://i.imgur.com/d9nZTf4.png)
