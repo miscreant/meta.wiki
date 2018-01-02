@@ -1,3 +1,11 @@
+## Import
+
+Import Miscreant into your project with the following:
+
+```js
+import * as miscreant from "miscreant";
+```
+
 ## Symmetric Encryption (AEAD)
 
 The Authenticated Encryption with Associated Data API, or `AEAD` API, is the recommended API for encrypting and decrypting data with Miscreant. It accepts a nonce, optional associated data (i.e. data you'd like to authenticate along with the encrypted message), and a message to encrypt.
