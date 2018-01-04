@@ -71,6 +71,8 @@ If you are considering using this software in a FIPS 140-2 environment, please c
 
 Please note that none of this code has undergone a FIPS audit to begin with, so if you intend to use it in that capacity, you're on your own and should fork/vendor your own copy.
 
+[NIST SP 800-38A]: https://dx.doi.org/10.6028/NIST.SP.800-38A
+[NIST SP 800-38B]: https://dx.doi.org/10.6028/NIST.SP.800-38B
 [submitted to NIST]: http://csrc.nist.gov/groups/ST/toolkit/BCM/documents/proposedmodes/siv/siv.pdf
 [proposed mode]: http://csrc.nist.gov/groups/ST/toolkit/BCM/modes_development.html
 
