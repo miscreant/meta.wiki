@@ -174,11 +174,3 @@ for more information.
 ### 12. Q: This project mentions security proofs several times. Where do I find them?
 
 A: Please see the paper [Deterministic Authenticated-Encryption: A Provable-Security Treatment of the Key-Wrap Problem]
-
-### 13. Q: Where are CHAIN/STREAM? I can't find them!
-
-A: The many claims of support in the READMEs are actually lies! They are not implemented yet.
-Support is forthcoming, sorry!
-
-Please see the tracking issues [CHAIN support (OAE2)] and [STREAM support (Nonce-based OAE)]
-to follow progress on adding support.
