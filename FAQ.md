@@ -173,4 +173,4 @@ for more information.
 
 ### 12. Q: This project mentions security proofs several times. Where do I find them?
 
-A: Please see the paper [Deterministic Authenticated-Encryption: A Provable-Security Treatment of the Key-Wrap Problem]
+A: Please see the paper [Deterministic Authenticated-Encryption: A Provable-Security Treatment of the Key-Wrap Problem](https://www.iacr.org/archive/eurocrypt2006/40040377/40040377.pdf)
