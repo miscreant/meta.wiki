@@ -95,6 +95,7 @@ Meanwhile [RFC 5297] is nearly a decade old, and **AES-SIV** has seen some organ
 
 Furthermore, Miscreant has a big advantage over any of the CAESAR contestants: simplicity. The Rust version, for example, which provides both **AES-SIV** and a fully parallelized implementation of **AES-PMAC-SIV**, implementing all parts of the constituent algorithms from scratch on top of the AES block encryption function alone, is a little more than 800 lines of code.
 
+[RFC 5297]: https://tools.ietf.org/html/rfc5297
 [CAESAR]: https://competitions.cr.yp.to/caesar-submissions.html
 
 ### 11. Q: Do you plan on supporting additional ciphers? (e.g. AES-GCM-SIV, HS1-SIV)
