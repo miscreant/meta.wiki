@@ -2,7 +2,7 @@
 
 <img alt="STREAM Diagram" src="https://miscreant.io/images/pmac.svg" width="500px">
 
-**AES-PMAC-SIV** provides effectively identical security properties as the original **AES-SIV** construction, but much better performance on systems which provide parallel hardware implementations of AES, namely Intel/AMD CPUs.
+**AES-PMAC-SIV** provides effectively identical security properties as the original **AES-SIV** construction, including [[nonce reuse misuse resistance]] but much better performance on systems which provide parallel hardware implementations of AES, namely Intel/AMD CPUs.
 
 Though it has not yet been described by a standards body and it is only presently available in Miscreant libraries, **AES-PMAC-SIV** is a compelling algorithm which retains all of the original security properties of **AES-SIV** according to [Phil Rogaway], the cryptographer who originally designed the **AES-SIV**, **AES-CMAC**, and **AES-PMAC** algorithms:
 
