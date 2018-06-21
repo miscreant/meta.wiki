@@ -30,7 +30,7 @@ import os
 from miscreant.aes.siv import SIV
 
 key = SIV.generate_key()
-siv = SIV.new(key)
+siv = SIV(key)
 
 message = "Hello, world!"
 nonce = os.urandom(16)
