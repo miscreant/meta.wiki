@@ -14,7 +14,7 @@ You can generate a random key using the `generate_key` method (default 32 bytes)
 
 ```python
 key = SIV.generate_key()
-siv = SIV.new(key)
+siv = SIV(key)
 ```
 
 #### Encryption (seal)
@@ -48,7 +48,7 @@ import os
 from miscreant.aes.siv import SIV
 
 key = SIV.generate_key()
-siv = SIV.new(key)
+siv = SIV(key)
 
 message = "Hello, world!"
 nonce = os.urandom(16)
