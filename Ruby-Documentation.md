@@ -36,7 +36,7 @@ It's recommended to include a unique "nonce" value with each message. This preve
 ```ruby
 message = "Hello, world!"
 nonce = Miscreant::AEAD.generate_nonce
-ciphertext = key.seal(message, nonce)
+ciphertext = encryptor.seal(message, nonce: nonce)
 ```
 
 ### Decryption (#open)
@@ -48,6 +48,6 @@ The `Miscreant::AEAD#open` method decrypts a binary-encoded ciphertext with the 
 ```ruby
 message = "Hello, world!"
 nonce = Miscreant::AEAD.generate_nonce
-ciphertext = key.seal(message, nonce)
-plaintext = key.open(ciphertext, nonce)
+ciphertext = encryptor.seal(message, nonce: nonce)
+plaintext = encryptor.open(ciphertext, nonce: nonce)
 ```
