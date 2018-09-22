@@ -40,7 +40,7 @@ a `nonceSize` of 16-bytes or greater to `newAEAD()`.
 Example:
 
 ```go
-import "github.com/miscreant/miscreant/go"
+import "github.com/miscreant/miscreant-go"
 
 // Create a 32-byte AES-SIV key
 k := miscreant.GenerateKey(32)
