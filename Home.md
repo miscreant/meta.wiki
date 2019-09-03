@@ -36,7 +36,7 @@ Algorithms provided by Miscreant:
 
 ### Ruby
 
-* [[Ruby Documentation]]
+* [Ruby Documentation](https://github.com/miscreant/miscreant.rb#api)
 * [Yardoc](http://www.rubydoc.info/gems/miscreant/0.3.0)
 
 ### Rust
