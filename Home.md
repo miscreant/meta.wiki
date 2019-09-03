@@ -32,7 +32,7 @@ Algorithms provided by Miscreant:
 
 ### Python
 
-* [[Python Documentation]]
+* [Python Documentation](https://github.com/miscreant/miscreant.py#api)
 
 ### Ruby
 
