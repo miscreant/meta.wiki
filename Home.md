@@ -23,8 +23,8 @@ Algorithms provided by Miscreant:
 
 ### Golang
 
-* [[Go Documentation]]
-* [godoc](https://godoc.org/github.com/miscreant/miscreant/go)
+* [Go Documentation](https://github.com/miscreant/miscreant.go#api)
+* [godoc](https://godoc.org/github.com/miscreant/miscreant.go/)
 
 ### JavaScript
 
