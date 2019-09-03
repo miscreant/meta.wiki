@@ -28,7 +28,7 @@ Algorithms provided by Miscreant:
 
 ### JavaScript
 
-* [[JavaScript Documentation]]
+* [JavaScript Documentation](https://github.com/miscreant/miscreant.js#api-symmetric-encryption-aead)
 
 ### Python
 
